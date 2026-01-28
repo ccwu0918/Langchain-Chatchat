@@ -7,9 +7,9 @@ torch >=2.0.1
 torchvision
 torchaudio
 fastapi>=0.103.1
-nltk~=3.8.1
+nltk~=3.9.2
 uvicorn~=0.23.1
-starlette~=0.27.0
+starlette~=0.52.1
 pydantic~=1.10.11
 unstructured[all-docs]>=0.10.4
 python-magic-bin; sys_platform == 'win32'
